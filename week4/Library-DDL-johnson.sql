@@ -75,4 +75,3 @@ CREATE TABLE IF NOT EXISTS library.book_loans
     FOREIGN KEY(card_no)
         REFERENCES library.borrower(card_no)
 );
-
